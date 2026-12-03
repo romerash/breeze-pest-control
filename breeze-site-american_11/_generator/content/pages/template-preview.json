@@ -18,7 +18,7 @@
     "description": "Hero description. This field accepts Markdown links, so an internal link like [our guarantee](/#guarantee) renders as a real link exactly where the copy places it.",
     "image": "/assets/hero.jpg",
     "imageAlt": "Breeze Pest Control truck and technician on a job in Sample City, Florida",
-    "offer": "★ Summer Special — <b>$100 OFF</b> Your Initial Service",
+    "offer": "★ Winter Special — <b>$100 OFF</b> Your Initial Service",
     "chips": [
       "<b>★ 4.9/5</b> Trusted Pensacola reviews",
       "Licensed &amp; insured · FDACS #JF257464",
